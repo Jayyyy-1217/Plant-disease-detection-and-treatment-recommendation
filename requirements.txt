@@ -1,0 +1,9 @@
+tensorflow
+keras
+opencv-python 
+streamlit 
+pillow 
+requests
+openai
+google.generativeai
+scikit-learn
